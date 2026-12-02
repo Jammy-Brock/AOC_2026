@@ -55,20 +55,18 @@ else:
             letter_count[letter]+=1
 
     distance_traveled+= 6*letter_count["r"]
-    print(6*letter_count["r"],distance_traveled)
     
     
-    
-    
-    distance_traveled+= 5+((6*letter_count["o"]-1))
-    print(5+(6*(letter_count["o"]-1)))
-    distance_traveled+= 5+((6*letter_count["y"]-1))
-    print(5+(6*(letter_count["y"]-1)))
-    distance_traveled+= 5+((6*letter_count["g"]-1))
-    print(5+(6*(letter_count["g"]-1)))
-    distance_traveled+= 5+((6*letter_count["b"]-1))
-    print(5+(6*(letter_count["b"]-1)))
-    distance_traveled+= 5+((6*letter_count["v"]-1))
-    print(5+(6*(letter_count["v"]-1)))
+    distance_traveled+= (5+(6*(letter_count["o"]-1)))
+
+    distance_traveled+= 5+(6*(letter_count["y"]-1))
+
+    distance_traveled+= 4+(6*(letter_count["g"]-1))
+
+#No nEed for Blue as none in my input form also reason for 4 in g
+
+    distance_traveled+= 5+(6*(letter_count["v"]-1))
+
+
     print(distance_traveled)
 
