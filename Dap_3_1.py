@@ -27,10 +27,7 @@ def x_checker(positions_dict,current_coord):
             y_checker(positions_dict,current_square,current_coord)##cehcks if viable y
             
     current_square = [current_coord]
-        
     return 
-
-
 
 def y_checker(positions_dict,current_square,current):
     for coords in positions_dict:
